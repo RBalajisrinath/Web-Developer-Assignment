@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mangalam HDPE Pipes — Premium Infrastructure Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="top"></div>
+
+    <!-- Top bar: logo + nav. Container caps width at 1240px with the responsive gutters from CSS. -->
+    <header class="site-header" id="siteHeader">
+      <div class="site-header__inner container">
+        <a class="logo" href="#top">
+          <span class="logo__line logo__line--accent">MANGALAM</span>
+          <span class="logo__line logo__line--blue">HDPE PIPES</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="#about">About Us</a>
+          <div class="nav__dropdown">
+            <button type="button" class="nav__drop-trigger" aria-expanded="false" aria-haspopup="true">
+              Products <span class="chevron" aria-hidden="true"></span>
+            </button>
+            <ul class="nav__menu" role="menu">
+              <li><a href="#hero" role="menuitem">HDPE Pipes &amp; Coils</a></li>
+              <li><a href="#products" role="menuitem">Fittings &amp; Accessories</a></li>
+              <li><a href="#specs" role="menuitem">Technical Specs</a></li>
+            </ul>
+          </div>
+          <a href="#contact" class="btn btn--primary">Contact Us</a>
+        </nav>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          id="navToggle"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Product hero: carousel + panel are filled in / wired up from main.js -->
+      <section class="hero-band" id="hero">
+        <div class="container">
+          <div class="breadcrumbs">
+            <a href="#products">Products</a>
+            <span class="breadcrumbs__sep" aria-hidden="true">›</span>
+            <span>Two For One Twister</span>
+          </div>
+          <div class="hero-band__card">
+            <div class="hero-band__grid">
+              <div class="carousel-section" data-carousel>
+                <div class="carousel-main-wrap">
+                  <div class="carousel-viewport" id="carouselViewport">
+                    <button type="button" class="carousel-arrow carousel-arrow--prev" id="carouselPrev" aria-label="Previous slide">
+                      ‹
+                    </button>
+                    <div class="carousel-slide-stack" id="carouselSlides"></div>
+                    <button type="button" class="carousel-arrow carousel-arrow--next" id="carouselNext" aria-label="Next slide">
+                      ›
+                    </button>
+                  </div>
+                  <div class="zoom-preview" id="zoomPreview" aria-hidden="true">
+                    <div class="zoom-preview__inner" id="zoomPreviewInner"></div>
+                  </div>
+                </div>
+                <div class="carousel-thumbs" id="carouselThumbs" role="tablist" aria-label="Carousel thumbnails"></div>
+              </div>
+
+              <aside class="product-panel">
+                <div class="badges">
+                  <span class="badge"><span class="badge__icon" aria-hidden="true"></span> BIS Certified</span>
+                  <span class="badge"><span class="badge__icon" aria-hidden="true"></span> ISO Certified</span>
+                  <span class="badge"><span class="badge__icon" aria-hidden="true"></span> CE Certified</span>
+                </div>
+                <h1 class="product-panel__title">Premium HDPE Pipes &amp; Coils for Modern Infrastructure</h1>
+                <ul class="checklist">
+                  <li>Leak-Proof Fusion Joints</li>
+                  <li>Chemical Resistance</li>
+                  <li>50+ Year Service Life</li>
+                  <li>Flexible Installation</li>
+                  <li>Flexible Installation</li>
+                </ul>
+                <div class="price-card">
+                  <p class="price-card__label">Price Range</p>
+                  <p class="price-card__value">₹4,80,000 - 7,90,000</p>
+                  <div class="price-card__tags">
+                    <span class="tag tag--shipping">Shipping: 6-12 days</span>
+                    <span class="tag tag--returns tag--shipping">Returns: If returned within 7 days</span>
+                  </div>
+                  <p class="price-card__cert">Certifications: ISO Certified, BIS Certified</p>
+                </div>
+                <div class="product-panel__actions">
+                  <button type="button" class="btn btn--primary btn--block" data-open-modal="quote">Get Custom Quote</button>
+                  <a class="btn btn--outline btn--block" href="#specs">View Technical Specs &gt;</a>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Logo strip / social proof -->
+      <section class="trust-bar">
+        <div class="container trust-bar__inner">
+          <p class="trust-bar__label">Trusted by Hundreds of Companies Globally</p>
+          <div class="trust-bar__logos">
+            <div class="trust-logo-block" aria-hidden="true">
+              <span class="trust-logo-block__name">EUROFLEX</span>
+              <span class="trust-logo-block__tag">WE CREATE SOLUTIONS</span>
+            </div>
+            <div class="trust-logo-block" aria-hidden="true">
+              <span class="trust-logo-block__name">EUROFLEX</span>
+              <span class="trust-logo-block__tag">WE CREATE SOLUTIONS</span>
+            </div>
+            <div class="trust-logo-block" aria-hidden="true">
+              <span class="trust-logo-block__name">EUROFLEX</span>
+              <span class="trust-logo-block__tag">WE CREATE SOLUTIONS</span>
+            </div>
+            <div class="trust-logo-block" aria-hidden="true">
+              <span class="trust-logo-block__name">EUROFLEX</span>
+              <span class="trust-logo-block__tag">WE CREATE SOLUTIONS</span>
+            </div>
+            <div class="trust-logo-block" aria-hidden="true">
+              <span class="trust-logo-block__name">EUROFLEX</span>
+              <span class="trust-logo-block__tag">WE CREATE SOLUTIONS</span>
+            </div>
+            <div class="trust-logo-block" aria-hidden="true">
+              <span class="trust-logo-block__name">EUROFLEX</span>
+              <span class="trust-logo-block__tag">WE CREATE SOLUTIONS</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dark specs table -->
+      <section class="section section--dark" id="specs">
+        <div class="container">
+          <header class="section__head section__head--light section__head--specs">
+            <h2>Technical Specifications at a Glance</h2>
+            <p>Comprehensive performance data demonstrating our commitment to quality and engineering excellence.</p>
+          </header>
+          <div class="table-wrap">
+            <table class="spec-table">
+              <thead>
+                <tr>
+                  <th>Parameter</th>
+                  <th>Specification</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Pipe Diameter Range</td>
+                  <td>20mm to 1600mm (3/4&quot; to 63&quot;)</td>
+                </tr>
+                <tr>
+                  <td>Pressure Ratings</td>
+                  <td>PN 2.5, PN 4, PN 6, PN 8, PN 10, PN 12.5, PN 16</td>
+                </tr>
+                <tr>
+                  <td>Standard Dimension Ratio</td>
+                  <td>SDR 33, SDR 26, SDR 21, SDR 17, SDR 13.6, SDR 11</td>
+                </tr>
+                <tr>
+                  <td>Operating Temperature</td>
+                  <td>−40°C to +80°C (−40°F to +176°F)</td>
+                </tr>
+                <tr>
+                  <td>Service Life</td>
+                  <td>50+ Years (at 20 degrees C, PN 10)</td>
+                </tr>
+                <tr>
+                  <td>Material Density</td>
+                  <td>0.95 – 0.96 g/cm³</td>
+                </tr>
+                <tr>
+                  <td>Certification Standards</td>
+                  <td>IS 5984, ISO 4427, ASTM D3035</td>
+                </tr>
+                <tr>
+                  <td>Joint Type</td>
+                  <td>Butt Fusion, Electrofusion, Mechanical</td>
+                </tr>
+                <tr>
+                  <td>Coil Lengths</td>
+                  <td>Up to 500m (for smaller diameters)</td>
+                </tr>
+                <tr>
+                  <td>Country of Origin</td>
+                  <td><span class="spec-flag" aria-hidden="true">🇮🇳</span> India</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="section__cta">
+            <button type="button" class="btn btn--ghost" data-open-modal="catalogue">
+              <span class="btn__icon" aria-hidden="true">↓</span>
+              Download Full Technical Datasheet
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature grid -->
+      <section class="section section--muted" id="about">
+        <div class="container">
+          <header class="section__head section__head--left">
+            <h2>Built to Last. Engineered to Perform.</h2>
+            <p>From bulk bags to technical threads, Meera delivers precision solutions for every stage of your packaging process.</p>
+          </header>
+          <div class="cards-grid cards-grid--features">
+            <article class="card card--feature">
+              <span class="card__icon" aria-hidden="true">💼</span>
+              <h3>Superior Chemical Resistance</h3>
+              <p class="card--feature__placeholder">
+                HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal pipes, they won't corrode, rust, or scale, ensuring pure water quality and extended service life in aggressive environments.
+              </p>
+            </article>
+            <article class="card card--feature">
+              <span class="card__icon" aria-hidden="true">🧵</span>
+              <h3>Exceptional Flexibility &amp; Durability</h3>
+              <p class="card--feature__placeholder">
+                HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal pipes, they won't corrode, rust, or scale, ensuring pure water quality and extended service life in aggressive environments.
+              </p>
+            </article>
+            <article class="card card--feature">
+              <span class="card__icon" aria-hidden="true">📦</span>
+              <h3>Leak-Proof Fusion Welding</h3>
+              <p class="card--feature__placeholder">
+                HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal pipes, they won't corrode, rust, or scale, ensuring pure water quality and extended service life in aggressive environments.
+              </p>
+            </article>
+            <article class="card card--feature">
+              <span class="card__icon" aria-hidden="true">⚙</span>
+              <h3>Cost-Effective Long-Term Solution</h3>
+              <p class="card--feature__placeholder">
+                HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal pipes, they won't corrode, rust, or scale, ensuring pure water quality and extended service life in aggressive environments.
+              </p>
+            </article>
+            <article class="card card--feature">
+              <span class="card__icon" aria-hidden="true">⚙</span>
+              <h3>Environmentally Sustainable</h3>
+              <p class="card--feature__placeholder">
+                HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal pipes, they won't corrode, rust, or scale, ensuring pure water quality and extended service life in aggressive environments.
+              </p>
+            </article>
+            <article class="card card--feature">
+              <span class="card__icon" aria-hidden="true">⚙</span>
+              <h3>Certified Quality Assurance</h3>
+              <p class="card--feature__placeholder">
+                HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal pipes, they won't corrode, rust, or scale, ensuring pure water quality and extended service life in aggressive environments.
+              </p>
+            </article>
+          </div>
+          <div class="section__cta section__cta--quote-pill">
+            <button type="button" class="btn btn--primary btn--pill" data-open-modal="quote">Request a Quote</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ (accordion injected) + catalogue email capture -->
+      <section class="section section--muted section--faq" id="faq">
+        <div class="container">
+          <header class="section__head section__head--left">
+            <h2><span class="text-accent">Frequently</span> <span class="faq-head-rest">Asked Questions</span></h2>
+          </header>
+          <div class="accordion" id="faqAccordion"></div>
+          <div class="newsletter-box">
+            <div>
+              <h3>Want us to email the entire catalogue?</h3>
+              <p>Enter your email and an expert will share the catalogue with you.</p>
+            </div>
+            <form class="newsletter-form" id="newsletterForm">
+              <label class="visually-hidden" for="newsletterEmail">Email address</label>
+              <input id="newsletterEmail" type="email" required placeholder="Email Address" />
+              <button type="submit" class="btn btn--primary">Request Catalogue</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Horizontal app cards; arrows scroll .apps-strip__wrap -->
+      <section class="section section--muted section--applications" id="applications">
+        <div class="container">
+          <header class="section__head section__head--apps">
+            <div class="section__head--apps-text">
+              <h2>Versatile Applications Across Industries</h2>
+              <p>From technical textiles to packaging materials, our precision-engineered machinery delivers superior performance across diverse applications.</p>
+            </div>
+            <div class="apps-carousel__arrows">
+              <button type="button" class="apps-carousel__btn" id="appsPrev" aria-label="Previous applications">‹</button>
+              <button type="button" class="apps-carousel__btn" id="appsNext" aria-label="Next applications">›</button>
+            </div>
+          </header>
+        </div>
+        <div class="apps-strip__wrap">
+          <div class="apps-strip">
+            <article class="app-card">
+              <div class="app-card__bg app-card__bg--a"></div>
+              <div class="app-card__overlay">
+                <h3>Fishnet Manufacturing</h3>
+                <p>High-performance twisting solutions for packaging yarn, strapping materials, and reinforcement threads used in modern packaging applications.</p>
+              </div>
+            </article>
+            <article class="app-card">
+              <div class="app-card__bg app-card__bg--b"></div>
+              <div class="app-card__overlay">
+                <h3>Fishnet Manufacturing</h3>
+                <p>High-performance twisting solutions for packaging yarn, strapping materials, and reinforcement threads used in modern packaging applications.</p>
+              </div>
+            </article>
+            <article class="app-card">
+              <div class="app-card__bg app-card__bg--c"></div>
+              <div class="app-card__overlay">
+                <h3>Fishnet Manufacturing</h3>
+                <p>High-performance twisting solutions for packaging yarn, strapping materials, and reinforcement threads used in modern packaging applications.</p>
+              </div>
+            </article>
+            <article class="app-card">
+              <div class="app-card__bg app-card__bg--d"></div>
+              <div class="app-card__overlay">
+                <h3>Fishnet Manufacturing</h3>
+                <p>High-performance twisting solutions for packaging yarn, strapping materials, and reinforcement threads used in modern packaging applications.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Process tabs: list + panels built in JS from tabData -->
+      <section class="section section--muted section--process" id="process">
+        <div class="container">
+          <div class="process-intro-frame">
+            <header class="section__head">
+              <h2>Advanced HDPE Pipe Manufacturing Process</h2>
+              <p>Our state-of-the-art extrusion technology ensures consistent quality, optimal material properties, and dimensional accuracy in every pipe we manufacture.</p>
+            </header>
+          </div>
+          <div class="tabs" data-tabs>
+            <div class="tabs__list" role="tablist"></div>
+            <div class="tabs__panels"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quotes carousel (cards from tItems in main.js) -->
+      <section class="section section--muted section--testimonials" id="testimonials">
+        <div class="container">
+          <header class="section__head">
+            <h2>Trusted Performance. Proven Results</h2>
+            <p>From innovative Two-For-One Twisters to specialized heat setting machines, we deliver complete solutions for modern textile manufacturing.</p>
+          </header>
+          <div class="testimonial-carousel">
+            <button type="button" class="t-carousel__btn" data-tdir="-1" aria-label="Previous testimonials">‹</button>
+            <div class="t-carousel__viewport">
+              <div class="t-carousel__track" id="testimonialTrack"></div>
+            </div>
+            <button type="button" class="t-carousel__btn" data-tdir="1" aria-label="Next testimonials">›</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Portfolio cards + inline CTA -->
+      <section class="section section--muted" id="products">
+        <div class="container">
+          <header class="section__head">
+            <h2>Complete Piping Solutions Portfolio</h2>
+            <p>
+              From innovative Two-For-One Twisters to specialized heat setting machines, we deliver complete solutions for modern textile
+              manufacturing.
+            </p>
+          </header>
+          <div class="cards-grid cards-grid--3">
+            <article class="card card--portfolio">
+              <h3>HDPE Fittings &amp; Accessories</h3>
+              <p>Complete range of electrofusion and butt fusion fittings, including elbows, tees, reducers, and couplers for seamless pipe connections.</p>
+              <div class="card__media zoom-hover" data-placeholder="fittings">
+                <img class="media-slot__img" alt="" width="350" height="220" decoding="async" hidden />
+                <div class="card__media-fallback" aria-hidden="true"></div>
+                <span class="card__media-label">Image placeholder</span>
+              </div>
+              <a class="btn btn--soft btn--block" href="#contact">Learn More</a>
+            </article>
+            <article class="card card--portfolio">
+              <h3>Professional Installation Services</h3>
+              <p>Expert installation and fusion welding services ensuring optimal system performance, compliance with standards, and long-term reliability.</p>
+              <div class="card__media zoom-hover" data-placeholder="install">
+                <img class="media-slot__img" alt="" width="350" height="220" decoding="async" hidden />
+                <div class="card__media-fallback" aria-hidden="true"></div>
+                <span class="card__media-label">Image placeholder</span>
+              </div>
+              <a class="btn btn--soft btn--block" href="#contact">Learn More</a>
+            </article>
+            <article class="card card--portfolio">
+              <h3>PE-RT Heating Pipes</h3>
+              <p>Polyethylene of Raised Temperature resistance pipes ideal for underfloor heating, radiator connections, and hot water applications.</p>
+              <div class="card__media zoom-hover" data-placeholder="pert">
+                <img class="media-slot__img" alt="" width="350" height="220" decoding="async" hidden />
+                <div class="card__media-fallback" aria-hidden="true"></div>
+                <span class="card__media-label">Image placeholder</span>
+              </div>
+              <a class="btn btn--soft btn--block" href="#contact">Learn More</a>
+            </article>
+          </div>
+          <div class="inline-cta">
+            <div>
+              <h3 class="inline-cta__heading">
+                Didn't find what <span class="text-accent-blue">you're looking for?</span>
+              </h3>
+              <p>Talk to our experts for custom solutions and tailored guidance.</p>
+            </div>
+            <a class="btn btn--primary" href="#contact"><span class="btn__headset" aria-hidden="true"></span> Talk to an Expert</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- PDF links (static for now) -->
+      <section class="section section--resources" id="downloads">
+        <div class="container">
+          <header class="section__head">
+            <h2>Resources &amp; Downloads</h2>
+            <p>Get all the technical documentation and resources you need to make informed decisions about our HDPE piping solutions.</p>
+          </header>
+          <ul class="download-list">
+            <li>
+              <span>HDPE Pipe Installation Manual (PDF)</span>
+              <a href="#" class="link-download">Download PDF <span aria-hidden="true">↓</span></a>
+            </li>
+            <li>
+              <span>Maintenance &amp; Inspection Handbook (PDF)</span>
+              <a href="#" class="link-download">Download PDF <span aria-hidden="true">↓</span></a>
+            </li>
+            <li>
+              <span>Engineering Specifications Sheet (PDF)</span>
+              <a href="#" class="link-download">Download PDF <span aria-hidden="true">↓</span></a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Contact split: copy + quote form -->
+      <section class="section section--cta-block" id="contact">
+        <div class="container cta-split">
+          <div class="cta-split__copy">
+            <h2>Ready to Transform Your Textile Manufacturing?</h2>
+            <p>Get a personalized consultation and quote for machinery solutions tailored to your specific production requirements.</p>
+            <hr class="cta-split__rule" />
+            <p class="cta-split__contact">
+              For immediate assistance, feel free to give us a direct call at
+              <a href="tel:+919999999999">+91-XXX-XXX-XXXX</a>. You can also send us a quick email at
+              <a href="mailto:info@meeraind.com">info@meeraind.com</a>.
+            </p>
+          </div>
+          <form class="quote-form" id="inlineQuoteForm">
+            <h3>Contact Us Today</h3>
+            <label class="visually-hidden" for="qName">Full name</label>
+            <input id="qName" name="name" type="text" placeholder="Full name" required />
+            <label class="visually-hidden" for="qCompany">Company name</label>
+            <input id="qCompany" name="company" type="text" placeholder="Company name" />
+            <label class="visually-hidden" for="qEmail">Email address</label>
+            <input id="qEmail" name="email" type="email" placeholder="Email address" required />
+            <div class="phone-row">
+              <label class="visually-hidden" for="qCc">Country code</label>
+              <select id="qCc" name="cc" aria-label="Country code">
+                <option value="+91">+91</option>
+                <option value="+1">+1</option>
+                <option value="+44">+44</option>
+              </select>
+              <label class="visually-hidden" for="qPhone">Phone number</label>
+              <input id="qPhone" name="phone" type="tel" placeholder="7003026616" />
+            </div>
+            <button type="submit" class="btn btn--dark btn--block">Request Custom Quote</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Site map + legal row -->
+    <footer class="site-footer">
+      <div class="container footer-banner">
+        <a class="logo logo--footer" href="#top">
+          <span class="logo__line logo__line--accent">MANGALAM</span>
+          <span class="logo__line logo__line--blue">HDPE PIPES</span>
+        </a>
+        <p class="footer-banner__tag">
+          <span class="footer-banner__line"
+            ><strong>Premium HDPE</strong> <span class="text-accent-blue">Pipes &amp; Fittings</span></span
+          ><br />
+          <span class="footer-banner__line"><span class="text-accent-blue">Manufacturer</span> <strong>in South India</strong></span>
+        </p>
+      </div>
+      <div class="container footer-grid">
+        <div>
+          <h4>About Us</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="#products">Packaging Industry Solutions</a></li>
+            <li><a href="#products">Fishnet Manufacturing</a></li>
+            <li><a href="#products">PPMF/Tapes and Twines</a></li>
+            <li><a href="#products">FIBC and Woven Sack</a></li>
+            <li><a href="#products">Carpet and Rugs Industry</a></li>
+            <li><a href="#products">Technical Textiles</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Products</h4>
+          <ul>
+            <li><a href="#hero">Two For One Twister</a></li>
+            <li><a href="#hero">TPRS Twister Machine</a></li>
+            <li><a href="#products">Ring Twisting Machines</a></li>
+            <li><a href="#products">Covering Machines</a></li>
+            <li><a href="#products">Heat Setting Equipment</a></li>
+            <li><a href="#products">Servo Controlled Winders</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li><span aria-hidden="true">📍</span> 2126, Road No. 2, GIDC Sachin, Surat - 394 230 Gujarat, India</li>
+            <li><span aria-hidden="true">☎</span> <a href="tel:+919999999999">+91-XXX-XXX-XXXX</a></li>
+            <li><span aria-hidden="true">✉</span> <a href="mailto:info@meeraind.com">info@meeraind.com</a></li>
+            <li><span aria-hidden="true">🎧</span> <a href="mailto:support@meeraind.com">support@meeraind.com</a></li>
+          </ul>
+          <div class="social-row" aria-label="Social links">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="X">x</a>
+            <a href="#" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>Copyright © 2025 Meera Industries Limited | All Rights Reserved</p>
+        <nav aria-label="Legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Sitemap</a>
+        </nav>
+      </div>
+    </footer>
+
+    <!-- Quote + brochure modals - opened from data-open-modal; handlers in main.js -->
+    <div class="modal-root" id="modalRoot" hidden>
+      <div class="modal-overlay" data-close-modal></div>
+      <div
+        class="modal modal--catalogue"
+        id="modalCatalogue"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalCatalogueTitle"
+        hidden
+      >
+        <button type="button" class="modal__close" data-close-modal aria-label="Close">&times;</button>
+        <h2 id="modalCatalogueTitle">Let us email the entire catalogue to you</h2>
+        <form id="formCatalogue" class="modal-form">
+          <label for="catEmail">Your Email <abbr title="required">*</abbr></label>
+          <input id="catEmail" type="email" required placeholder="example@gmail.com" />
+          <label for="catPhone">Your Contact (Optional)</label>
+          <input id="catPhone" type="tel" placeholder="+91-0000000000" />
+          <div class="modal-form__actions">
+            <button type="submit" class="btn btn--brochure">Download Brochure</button>
+          </div>
+        </form>
+      </div>
+      <div class="modal" id="modalQuote" role="dialog" aria-modal="true" aria-labelledby="modalQuoteTitle" hidden>
+        <button type="button" class="modal__close" data-close-modal aria-label="Close">&times;</button>
+        <h2 id="modalQuoteTitle">Request a call back</h2>
+        <form id="formQuote" class="modal-form">
+          <label for="mqName">Full name</label>
+          <input id="mqName" type="text" required />
+          <label for="mqCompany">Company name</label>
+          <input id="mqCompany" type="text" />
+          <label for="mqEmail">Email address</label>
+          <input id="mqEmail" type="email" required />
+          <div class="phone-row">
+            <label class="visually-hidden" for="mqCc">Country code</label>
+            <select id="mqCc" aria-label="Country code">
+              <option value="+91">+91</option>
+              <option value="+1">+1</option>
+            </select>
+            <label class="visually-hidden" for="mqPhone">Phone number</label>
+            <input id="mqPhone" type="tel" placeholder="7003026616" required />
+          </div>
+          <div class="modal-form__actions">
+            <button type="submit" class="btn btn--primary">Submit Form</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
